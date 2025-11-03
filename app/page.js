@@ -10,7 +10,7 @@ export default function Home() {
   const handleLogin = () => {
     setIsLoading(true)
     const client_id = process.env.NEXT_PUBLIC_SPOTIFY_CLIENT_ID;
-    const redirect_uri = 'http://127.0.0.1:3000/callback';
+    const redirect_uri = 'https://stats-dashh.vercel.app/callback';
     const scope = 'user-read-private user-top-read user-read-recently-played';
 
     const authUrl = new URL("https://accounts.spotify.com/authorize");

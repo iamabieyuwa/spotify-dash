@@ -6,7 +6,7 @@ export async function POST(request) {
 
     const CLIENT_ID = process.env.NEXT_PUBLIC_SPOTIFY_CLIENT_ID;
     const CLIENT_SECRET = process.env.SPOTIFY_CLIENT_SECRET;
-    const REDIRECT_URI = "http://127.0.0.1:3000/callback";
+    const REDIRECT_URI = "https://stats-dashh.vercel.app/callback";
 
     if (!CLIENT_ID || !CLIENT_SECRET) {
       return NextResponse.json(
